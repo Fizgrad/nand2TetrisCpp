@@ -2,7 +2,7 @@
 #include <fstream>
 #include <string>
 
-// Emits Hack assembly code for VM commands (Nand2Tetris).
+// Emits Hack assembly code for VM commands.
 class CodeWriter {
 public:
   explicit CodeWriter(const std::string &out_path);

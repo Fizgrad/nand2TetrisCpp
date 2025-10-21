@@ -10,7 +10,7 @@ cmake ..
 cmake --build . -j
 ```
 
-This produces the `vmtranslator` executable.
+This produces the `vmtranslator` executable in `build`.
 
 ## Usage
 

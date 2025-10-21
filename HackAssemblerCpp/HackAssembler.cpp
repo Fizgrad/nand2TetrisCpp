@@ -3,11 +3,6 @@
 using namespace std;
 namespace fs = std::filesystem;
 
-// -----------------------------
-// Hack Assembler (single-file)
-// C++17 rewrite of the classic nand2tetris assembler
-// -----------------------------
-
 // Instruction kinds
 enum class InstrType { A_INSTR, C_INSTR, L_INSTR, UNKNOWN };
 
